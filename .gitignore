@@ -1,0 +1,8 @@
+data/input/*
+!data/input/.gitkeep
+data/output/*
+!data/output/.gitkeep
+*.xlsx
+__pycache__/
+*.pyc
+.DS_Store
